@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#090d16">
+	<meta name="description" content="Explore every No Man's Sky starship part combination in 3D, straight in your browser. Seven ship families, driven by the game's own descriptor data.">
+	<title>No Man's Sky Starship 3D Model Viewer</title>
+	<link rel="canonical" href="https://apexfatality93.github.io/nms-ship-viewer/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="NMS Starship 3D Model Viewer">
+	<meta property="og:title" content="No Man's Sky Starship 3D Model Viewer">
+	<meta property="og:description" content="Explore every No Man's Sky starship part combination in 3D, straight in your browser. Seven ship families, driven by the game's own descriptor data.">
+	<meta property="og:url" content="https://apexfatality93.github.io/nms-ship-viewer/">
+	<meta property="og:image" content="https://apexfatality93.github.io/nms-ship-viewer/assets/og-image.png">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="A No Man's Sky Sentinel Interceptor rendered in the viewer.">
+	<meta property="og:locale" content="en_US">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="No Man's Sky Starship 3D Model Viewer">
+	<meta name="twitter:description" content="Explore every No Man's Sky starship part combination in 3D, straight in your browser.">
+	<meta name="twitter:image" content="https://apexfatality93.github.io/nms-ship-viewer/assets/og-image.png">
+	<meta name="twitter:image:alt" content="A No Man's Sky Sentinel Interceptor rendered in the viewer.">
+
+	<link rel="icon" href="./favicon/favicon.ico" sizes="any">
+	<link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
+	<link rel="manifest" href="./favicon/site.webmanifest">
+
+	<link rel="stylesheet" href="./styles.css">
+
+	<script type="importmap">
+		{
+			"imports": {
+				"three": "./js/vendor/three/three.module.min.js",
+				"three/addons/": "./js/vendor/three/addons/"
+			}
+		}
+	</script>
+</head>
+
+<body data-viewer-state="loading">
+	<div class="app-shell">
+		<header class="topbar">
+			<div class="brand">
+				<img class="brand-mark" src="./favicon/android-chrome-192x192.png" alt=""
+						 width="42" height="42" decoding="async">
+				<div>
+					<p class="eyebrow">No Man's Sky</p>
+					<h1>Starship 3D Model Viewer</h1>
+				</div>
+			</div>
+		</header>
+
+		<main class="workspace">
+			<aside class="control-panel" aria-label="Ship configuration">
+				<div class="panel-scroll">
+					<section class="panel-section model-section">
+						<label class="select-label" for="model-select">Ship type selected</label>
+						<select id="model-select" class="model-select" disabled aria-label="Ship type"></select>
+						<p class="section-copy">Choose parts below to preview combinations seen in-game.</p>
+					</section>
+
+					<section class="panel-section parts-section">
+						<div class="section-heading">
+							<div>
+								<p class="eyebrow">CONFIGURATION</p>
+								<h2>Ship parts</h2>
+							</div>
+							<div class="heading-actions">
+								<button class="text-button" id="randomize-parts" type="button"
+												title="Pick a random option in every slot">Randomize</button>
+								<button class="text-button" id="reset-parts" type="button"
+												title="Return every slot to its first option">Reset</button>
+							</div>
+						</div>
+						<div id="part-controls" class="part-controls" aria-live="polite"></div>
+					</section>
+				</div>
+			</aside>
+
+			<section class="viewer-panel" aria-label="3D model viewer">
+				<div id="viewer" class="viewer"></div>
+
+				<div class="loading-screen" id="loading-screen">
+					<div class="loading-card">
+						<div class="loader-orbit" aria-hidden="true"><span></span></div>
+						<p class="eyebrow">LOADING 3D ASSET</p>
+						<strong id="loading-label">Solar.glb</strong>
+						<div class="progress-track" aria-hidden="true">
+							<div class="progress-fill" id="progress-fill"></div>
+						</div>
+						<span id="progress-label">Preparing model…</span>
+					</div>
+				</div>
+
+				<div class="viewer-toolbar" aria-label="Viewer controls">
+					<button class="tool-button" id="reset-camera" type="button"
+									title="Return to the camera position this model loaded with">
+						<span aria-hidden="true">↺</span><span>Reset View</span>
+					</button>
+					<button class="tool-button active" id="toggle-grid" type="button" aria-pressed="true"
+									title="Show or hide the ground grid">
+						<span aria-hidden="true">#</span><span>Toggle Grid</span>
+					</button>
+					<button class="tool-button" id="auto-rotate" type="button" aria-pressed="false"
+									title="Slowly orbit the camera around the ship">
+						<span aria-hidden="true">⟳</span><span>Auto Rotate</span>
+					</button>
+					<button class="tool-button" id="take-screenshot" type="button"
+									title="Save the current view as a PNG">
+						<span aria-hidden="true">◉</span><span>Take Screenshot</span>
+					</button>
+				</div>
+
+				<div class="camera-toolbar" role="group" aria-label="Camera">
+					<div class="preset-group" role="group" aria-label="Camera angle">
+						<button class="preset-button" id="view-front" type="button" title="Front view">Front</button>
+						<button class="preset-button" id="view-side" type="button" title="Side view">Side</button>
+						<button class="preset-button" id="view-top" type="button" title="Top view">Top</button>
+					</div>
+					<div class="camera-divider" aria-hidden="true"></div>
+					<div class="nudge-row" role="group" aria-label="Zoom">
+						<button class="nudge-button" id="zoom-in" type="button" title="Zoom in" aria-label="Zoom in">
+							<span aria-hidden="true">+</span>
+						</button>
+						<button class="nudge-button" id="zoom-out" type="button" title="Zoom out" aria-label="Zoom out">
+							<span aria-hidden="true">−</span>
+						</button>
+					</div>
+					<div class="nudge-row" role="group" aria-label="Rotate">
+						<button class="nudge-button" id="rotate-left" type="button" title="Rotate left" aria-label="Rotate left">
+							<span aria-hidden="true">↶</span>
+						</button>
+						<button class="nudge-button" id="rotate-right" type="button" title="Rotate right" aria-label="Rotate right">
+							<span aria-hidden="true">↷</span>
+						</button>
+					</div>
+				</div>
+
+				<div class="viewer-help">
+					<span><b>Drag</b> rotate</span>
+					<span><b>Wheel</b> zoom</span>
+					<span><b>Right drag</b> pan</span>
+				</div>
+
+				<div class="selection-summary" id="selection-summary" aria-label="Current configuration"></div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<p class="footer-legal">
+				Fan-made project, not affiliated with or endorsed by Hello Games.
+				<span class="footer-sep" aria-hidden="true">&middot;</span>
+				No Man's Sky and all related ships, models, textures and trademarks are
+				the property of <strong>Hello Games</strong>, used here for
+				non-commercial fan purposes.
+			</p>
+			<a class="footer-link" href="https://github.com/ApexFatality93/nms-ship-viewer"
+				 target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+		</footer>
+	</div>
+
+	<noscript>This viewer requires JavaScript.</noscript>
+	<script type="module" src="./js/app.js"></script>
+</body>
+</html>

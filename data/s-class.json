@@ -1,0 +1,318 @@
+{
+  "format": "nms-ordinary-b1-standalone-root-v1",
+  "family": "s-class",
+  "root": {
+    "lists": [
+      {
+        "type_id": "_SCLASSSHIP_",
+        "source_order": 0,
+        "descriptors": [
+          {
+            "id": "_SCLASSSHIP_ROY",
+            "name": "_SClassShip_Royal",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ENGINE_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ENGINE_A",
+                      "name": "_Engine_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/ENGINE/ENGINE_A.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_THRUSTER_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_Thruster_1",
+                                "name": "_Thruster_1",
+                                "label": "Thruster 1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_Thruster_2",
+                                "name": "_Thruster_2",
+                                "label": "Thruster 2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_ENGINE_B",
+                      "name": "_Engine_B",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/ENGINE/ENGINE_B.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINE_C",
+                      "name": "_Engine_C",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/ENGINE/ENGINE_C.SCENE.MBIN"
+                      ],
+                      "source_order": 2,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_WINGS_",
+                  "source_order": 1,
+                  "descriptors": [
+                    {
+                      "id": "_WINGS_A",
+                      "name": "_Wings_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/WINGS/WINGS_A.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_WINGS_B",
+                      "name": "_Wings_B",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/WINGS/WINGS_B.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_WINGS_C",
+                      "name": "_Wings_C",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/WINGS/WINGS_C.SCENE.MBIN"
+                      ],
+                      "source_order": 2,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_COCKPIT_",
+                  "source_order": 2,
+                  "descriptors": [
+                    {
+                      "id": "_COCKPIT_A",
+                      "name": "_CockPit_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/COCKPIT/COCKPIT_A.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_LANDINGGEAR_",
+                  "source_order": 3,
+                  "descriptors": [
+                    {
+                      "id": "_LANDINGGEAR_A",
+                      "name": "_LandingGear_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/LANDINGGEAR/LANDINGGEAR_A.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_TOPWING_",
+                  "source_order": 4,
+                  "descriptors": [
+                    {
+                      "id": "_TOPWING_A",
+                      "name": "_TopWing_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/TOPWING/TOPWING_A.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_DETAILACC_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_DetailAcc_1",
+                                "name": "_DetailAcc_1",
+                                "label": "Detail 1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_2",
+                                "name": "_DetailAcc_2",
+                                "label": "Detail 2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_3",
+                                "name": "_DetailAcc_3",
+                                "label": "Detail 3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_4",
+                                "name": "_DetailAcc_4",
+                                "label": "Detail 4",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_5",
+                                "name": "_DetailAcc_5",
+                                "label": "Detail 5",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 4,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_TOPWING_B",
+                      "name": "_TopWing_B",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/TOPWING/TOPWING_B.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_DETAILACC_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_DetailAcc_1.001",
+                                "name": "_DetailAcc_1.001",
+                                "label": "Detail 1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_2.001",
+                                "name": "_DetailAcc_2.001",
+                                "label": "Detail 2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_3.001",
+                                "name": "_DetailAcc_3.001",
+                                "label": "Detail 3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_4.001",
+                                "name": "_DetailAcc_4.001",
+                                "label": "Detail 4",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": null
+                              },
+                              {
+                                "id": "_DetailAcc_5.001",
+                                "name": "_DetailAcc_5.001",
+                                "label": "Detail 5",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 4,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_TOPWING_C",
+                      "name": "_TopWing_C",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/S-CLASS/ROYALPARTS/TOPWING/TOPWING_C.SCENE.MBIN"
+                      ],
+                      "source_order": 2,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "label": "Royal Exotic"
+          },
+          {
+            "id": "_SCLASSSHIP_SQU",
+            "name": "_SClassShip_SquidxRARE",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/S-CLASS/SQUIDPARTS/ENGINE/ENGINE_A.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/S-CLASS/SQUIDPARTS/COCKPIT/COCKPIT_A.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/S-CLASS/SQUIDPARTS/LANDINGGEAR/LANDINGGEAR_A.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/S-CLASS/SQUIDPARTS/NOSESECTION/NOSESECTION_A.SCENE.MBIN"
+            ],
+            "source_order": 1,
+            "children": null,
+            "label": "Squid Exotic"
+          }
+        ]
+      }
+    ]
+  }
+}

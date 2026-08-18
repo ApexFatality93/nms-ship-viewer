@@ -1,0 +1,355 @@
+{
+  "format": "nms-ordinary-b1-standalone-root-v1",
+  "family": "sailship",
+  "root": {
+    "lists": [
+      {
+        "type_id": "_ROOTJNT_",
+        "source_order": 0,
+        "descriptors": [
+          {
+            "id": "_ROOTJNT_",
+            "name": "_RootJNT_",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 0,
+            "children": null
+          }
+        ]
+      },
+      {
+        "type_id": "_TIPS_",
+        "source_order": 1,
+        "descriptors": [
+          {
+            "id": "_TIPS_A",
+            "name": "_Tips_A",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 0,
+            "children": null
+          },
+          {
+            "id": "_TIPS_B",
+            "name": "_Tips_B",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 1,
+            "children": null
+          },
+          {
+            "id": "_TIPS_C",
+            "name": "_Tips_C",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 2,
+            "children": null
+          },
+          {
+            "id": "_TIPS_D",
+            "name": "_Tips_D",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 3,
+            "children": null
+          },
+          {
+            "id": "_TIPS_E",
+            "name": "_Tips_E",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 4,
+            "children": null
+          }
+        ]
+      },
+      {
+        "type_id": "_WINGS_",
+        "source_order": 2,
+        "descriptors": [
+          {
+            "id": "_WINGS_A",
+            "name": "_Wings_A",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_JNT_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_JNT_PARENTCONSTRAINT1",
+                      "name": "_JNT_parentConstraint1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_B",
+            "name": "_Wings_B",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN"
+            ],
+            "source_order": 1,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_JNT_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_JNT_PARENTCONSTRAINT1",
+                      "name": "_JNT_parentConstraint1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_C",
+            "name": "_Wings_C",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN"
+            ],
+            "source_order": 2,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_JNT_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_JNT_PARENTCONSTRAINT1",
+                      "name": "_JNT_parentConstraint1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_D",
+            "name": "_Wings_D",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN"
+            ],
+            "source_order": 3,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_JNT_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_JNT_PARENTCONSTRAINT1",
+                      "name": "_JNT_parentConstraint1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_E",
+            "name": "_Wings_E",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN"
+            ],
+            "source_order": 4,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_JNT_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_JNT_PARENTCONSTRAINT1",
+                      "name": "_JNT_parentConstraint1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_F",
+            "name": "_Wings_F",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN"
+            ],
+            "source_order": 5,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_JNT_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_JNT_PARENTCONSTRAINT1",
+                      "name": "_JNT_parentConstraint1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "type_id": "_BODY_",
+        "source_order": 3,
+        "descriptors": [
+          {
+            "id": "_BODY_A",
+            "name": "_Body_A",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": null
+          },
+          {
+            "id": "_BODY_B",
+            "name": "_Body_B",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 1,
+            "children": null
+          },
+          {
+            "id": "_BODY_C",
+            "name": "_Body_C",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 2,
+            "children": null
+          },
+          {
+            "id": "_BODY_D",
+            "name": "_Body_D",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 3,
+            "children": null
+          },
+          {
+            "id": "_BODY_E",
+            "name": "_Body_E",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 4,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_PROCDUMMY_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_PROCDUMMY_E",
+                      "name": "_ProcDummy_E",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_BODY_F",
+            "name": "_Body_F",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SAILSHIP/SAILSHIPPARTS/SAILSHIPAIRVENT.SCENE.MBIN",
+              "MODELS/COMMON/SPACECRAFT/SHARED/WEAPONS/SHIPGUN.SCENE.MBIN"
+            ],
+            "source_order": 5,
+            "children": null
+          }
+        ]
+      },
+      {
+        "type_id": "_SAILS_",
+        "source_order": 4,
+        "descriptors": [
+          {
+            "id": "_SAILS_A",
+            "name": "_Sails_A",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 0,
+            "children": null
+          },
+          {
+            "id": "_SAILS_B",
+            "name": "_Sails_B",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 1,
+            "children": null
+          },
+          {
+            "id": "_SAILS_C",
+            "name": "_Sails_C",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 2,
+            "children": null
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+[
+	{
+		"id": "solar",
+		"name": "Solar",
+		"family": "sailship",
+		"model": "./models/Solar.glb",
+		"rules": "./data/sailship.json"
+	},
+	{
+		"id": "fighter",
+		"name": "Fighter",
+		"family": "fighter",
+		"model": "./models/Fighter.glb",
+		"rules": "./data/fighter.json"
+	},
+	{
+		"id": "hauler",
+		"name": "Hauler",
+		"family": "dropship",
+		"model": "./models/Hauler.glb",
+		"rules": "./data/dropship.json"
+	},
+	{
+		"id": "exotic",
+		"name": "Exotic",
+		"family": "s-class",
+		"model": "./models/Exotic.glb",
+		"rules": "./data/s-class.json"
+	},
+	{
+		"id": "explorer",
+		"name": "Explorer",
+		"family": "scientific",
+		"model": "./models/Explorer.glb",
+		"rules": "./data/scientific.json"
+	},
+	{
+		"id": "shuttle",
+		"name": "Shuttle",
+		"family": "shuttle",
+		"model": "./models/Shuttle.glb",
+		"rules": "./data/shuttle.json"
+	},
+	{
+		"id": "interceptor",
+		"name": "Interceptor",
+		"family": "sentinelship",
+		"model": "./models/Interceptor.glb",
+		"rules": "./data/interceptor.json"
+	}
+]

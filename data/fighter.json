@@ -1,0 +1,762 @@
+{
+  "format": "nms-ordinary-b1-standalone-root-v1",
+  "family": "fighter",
+  "root": {
+    "lists": [
+      {
+        "type_id": "_ENGINE_",
+        "source_order": 0,
+        "descriptors": [
+          {
+            "id": "_ENGINE_B",
+            "name": "_Engine_B",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/ENGINE/ENGINE_B/ENGINEB.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": null
+          },
+          {
+            "id": "_ENGINE_C",
+            "name": "_Engine_C",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/ENGINE/ENGINE_C/ENGINEC.SCENE.MBIN"
+            ],
+            "source_order": 1,
+            "children": null
+          },
+          {
+            "id": "_ENGINE_D",
+            "name": "_Engine_D",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/ENGINE/ENGINE_D/ENGINED.SCENE.MBIN"
+            ],
+            "source_order": 2,
+            "children": null
+          }
+        ]
+      },
+      {
+        "type_id": "_WINGS_",
+        "source_order": 1,
+        "descriptors": [
+          {
+            "id": "_WINGS_A",
+            "name": "_Wings_A",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_A/WINGS_A.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A",
+                      "name": "_Acc_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_NONE",
+                      "name": "_Acc_None",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_B",
+            "name": "_Wings_B",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_B/WINGSB.SCENE.MBIN"
+            ],
+            "source_order": 1,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A1",
+                      "name": "_Acc_A1",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_NONE1",
+                      "name": "_Acc_None1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_SUBWINGS_",
+                  "source_order": 99,
+                  "descriptors": [
+                    {
+                      "id": "_SubWings_A",
+                      "name": "_SubWings_A",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_B",
+                      "name": "_SubWings_B",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_C",
+                      "name": "_SubWings_C",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_D",
+                      "name": "_SubWings_D",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_None",
+                      "name": "_SubWings_None",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_D",
+            "name": "_Wings_D",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_D/WINGSD.SCENE.MBIN"
+            ],
+            "source_order": 2,
+            "children": null
+          },
+          {
+            "id": "_WINGS_E",
+            "name": "_Wings_E",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_E/WINGSE.SCENE.MBIN"
+            ],
+            "source_order": 3,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A2",
+                      "name": "_Acc_A2",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_NONE2",
+                      "name": "_Acc_None2",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_SUBWINGS_",
+                  "source_order": 99,
+                  "descriptors": [
+                    {
+                      "id": "_SubWings_A.001",
+                      "name": "_SubWings_A.001",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_B.001",
+                      "name": "_SubWings_B.001",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_C.001",
+                      "name": "_SubWings_C.001",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_D.001",
+                      "name": "_SubWings_D.001",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_E",
+                      "name": "_SubWings_E",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_F",
+                      "name": "_SubWings_F",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 5,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_F",
+            "name": "_Wings_F",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_F/WINGS_F.SCENE.MBIN"
+            ],
+            "source_order": 4,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A3",
+                      "name": "_Acc_A3",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_NONE3",
+                      "name": "_Acc_None3",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_SUBWINGS_",
+                  "source_order": 99,
+                  "descriptors": [
+                    {
+                      "id": "_SubWings_C.002",
+                      "name": "_SubWings_C.002",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_D.002",
+                      "name": "_SubWings_D.002",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_E.001",
+                      "name": "_SubWings_E.001",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_G",
+            "name": "_Wings_G",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_G/WINGSG.SCENE.MBIN"
+            ],
+            "source_order": 5,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A4",
+                      "name": "_Acc_A4",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_NONE4",
+                      "name": "_Acc_None4",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_H",
+            "name": "_Wings_H",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_H/WINGSH.SCENE.MBIN"
+            ],
+            "source_order": 6,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A5",
+                      "name": "_Acc_A5",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_NONE5",
+                      "name": "_Acc_None5",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_SUBWINGS_",
+                  "source_order": 99,
+                  "descriptors": [
+                    {
+                      "id": "_SubWings_A.002",
+                      "name": "_SubWings_A.002",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_B.002",
+                      "name": "_SubWings_B.002",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_C.003",
+                      "name": "_SubWings_C.003",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_D.003",
+                      "name": "_SubWings_D.003",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_SubWings_None.001",
+                      "name": "_SubWings_None.001",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_I",
+            "name": "_Wings_I",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_I/WINGSI.SCENE.MBIN"
+            ],
+            "source_order": 7,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_NONE6",
+                      "name": "_Acc_None6",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ACC_A10",
+                      "name": "_Acc_A10",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_J",
+            "name": "_Wings_J",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_J/WINGSJ.SCENE.MBIN"
+            ],
+            "source_order": 8,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ACC_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ACC_A6",
+                      "name": "_Acc_A6",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/ACCESSORIES/ACCA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_WING_PROFILE_",
+                  "source_order": 99,
+                  "descriptors": [
+                    {
+                      "id": "_WingsJ_Full",
+                      "name": "_WingsJ_Full",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_WingsJ_Low",
+                      "name": "_WingsJ_Low",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_WingsJ_Mid",
+                      "name": "_WingsJ_Mid",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_K",
+            "name": "_Wings_K",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/WINGS/WINGS_K/WINGSK.SCENE.MBIN"
+            ],
+            "source_order": 9,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_WING_PROFILE_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_WingsK_A",
+                      "name": "_WingsK_A",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_SUBWINGS_",
+                            "source_order": 99,
+                            "descriptors": [
+                              {
+                                "id": "_SubWings_A.003",
+                                "name": "_SubWings_A.003",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_SubWings_None.002",
+                                "name": "_SubWings_None.002",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WingsK_B",
+                      "name": "_WingsK_B",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_SUBWINGS_",
+                            "source_order": 99,
+                            "descriptors": [
+                              {
+                                "id": "_SubWings_A1",
+                                "name": "_SubWings_A1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_SubWings_B1",
+                                "name": "_SubWings_B1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_SubWings_C1",
+                                "name": "_SubWings_C1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "type_id": "_COCKPIT_",
+        "source_order": 2,
+        "descriptors": [
+          {
+            "id": "_COCKPIT_A",
+            "name": "_Cockpit_A",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/COCKPIT/COCKPIT_A/COCKPITA.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_ANOSE_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_ANOSE_A",
+                      "name": "_ANose_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/NOSE/COCKPITA_NOSEA/COCKPITANOSEA.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ANOSE_B",
+                      "name": "_ANose_B",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/NOSE/COCKPITA_NOSEB/COCKPITANOSEB.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_ANOSE_C",
+                      "name": "_ANose_C",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/NOSE/COCKPITA_NOSEC/COCKPITANOSEC.SCENE.MBIN"
+                      ],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_ANOSE_D",
+                      "name": "_ANose_D",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/NOSE/COCKPITA_NOSED/COCKPITANOSED.SCENE.MBIN"
+                      ],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_ANOSE_E",
+                      "name": "_ANose_E",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/FIGHTERS/NOSE/COCKPITA_NOSEE/COCKPITANOSEE.SCENE.MBIN"
+                      ],
+                      "source_order": 4,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_COCKPIT_B",
+            "name": "_Cockpit_B",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/COCKPIT/COCKPIT_B/COCKPITB.SCENE.MBIN"
+            ],
+            "source_order": 1,
+            "children": null
+          },
+          {
+            "id": "_COCKPIT_D",
+            "name": "_Cockpit_D",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/COCKPIT/COCKPIT_D/COCKPITD.SCENE.MBIN"
+            ],
+            "source_order": 2,
+            "children": null
+          },
+          {
+            "id": "_COCKPIT_E",
+            "name": "_Cockpit_E",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/COCKPIT/COCKPIT_E/COCKPIT_E.SCENE.MBIN"
+            ],
+            "source_order": 3,
+            "children": null
+          },
+          {
+            "id": "_COCKPIT_F",
+            "name": "_Cockpit_F",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/FIGHTERS/COCKPIT/COCKPIT_F/COCKPTF.SCENE.MBIN"
+            ],
+            "source_order": 4,
+            "children": null
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2996 @@
+{
+  "format": "nms-ordinary-b1-standalone-root-v1",
+  "family": "sentinelship",
+  "root": {
+    "lists": [
+      {
+        "type_id": "_PIT_",
+        "source_order": 0,
+        "descriptors": [
+          {
+            "id": "_PIT_A",
+            "name": "_Pit_A",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 0,
+            "children": null
+          },
+          {
+            "id": "_PIT_B",
+            "name": "_Pit_B",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 1,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_LIGHTS_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_LIGHTS_NULL1",
+                      "name": "_Lights_NULL1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_A1",
+                      "name": "_Lights_A1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_B1",
+                      "name": "_Lights_B1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_C1",
+                      "name": "_Lights_C1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_D1",
+                      "name": "_Lights_D1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_E1",
+                      "name": "_Lights_E1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 5,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_F1",
+                      "name": "_Lights_F1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 6,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_G1",
+                      "name": "_Lights_G1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 7,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_H1",
+                      "name": "_Lights_H1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 8,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_I1",
+                      "name": "_Lights_I1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 9,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_J2",
+                      "name": "_Lights_J2",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 10,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_G8",
+                      "name": "_Lights_G8",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 11,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_PIT_C",
+            "name": "_Pit_C",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 2,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_LIGHTS_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_LIGHTS_NULL",
+                      "name": "_Lights_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_A",
+                      "name": "_Lights_A",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_B",
+                      "name": "_Lights_B",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_C",
+                      "name": "_Lights_C",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_D",
+                      "name": "_Lights_D",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_E",
+                      "name": "_Lights_E",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 5,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_F",
+                      "name": "_Lights_F",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 6,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_G",
+                      "name": "_Lights_G",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 7,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_H",
+                      "name": "_Lights_H",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 8,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_I",
+                      "name": "_Lights_I",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 9,
+                      "children": null
+                    },
+                    {
+                      "id": "_LIGHTS_J",
+                      "name": "_Lights_J",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 10,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "type_id": "_TOPFLAP_",
+        "source_order": 1,
+        "descriptors": [
+          {
+            "id": "_TOPFLAP_A",
+            "name": "_TopFlap_A",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 0,
+            "children": null
+          },
+          {
+            "id": "_TOPFLAP_NULL",
+            "name": "_TopFlap_Null",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 1,
+            "children": null
+          }
+        ]
+      },
+      {
+        "type_id": "_WINGS_",
+        "source_order": 2,
+        "descriptors": [
+          {
+            "id": "_WINGS_V",
+            "name": "_Wings_V",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 0,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_WINGSO_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_WINGSO_NULL",
+                      "name": "_WingsO_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_WINGSO_OFLIP",
+                      "name": "_WingsO_oFlip",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_VAR_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_VAR_1",
+                                "name": "_var_1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_EXTRAWINGS_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_EXTRAWINGS_NULLQ",
+                                          "name": "_extrawings_NULLq",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_EXTRAWINGS_TOPS4Q",
+                                          "name": "_extrawings_tops4q",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_BLACK1Q",
+                                                    "name": "_Type_Black1q",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE1Q",
+                                                    "name": "_Type_White1q",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL1Q",
+                                                    "name": "_Type_Sentinel1q",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGSO_OTOP",
+                      "name": "_WingsO_oTop",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_AXWINGSS_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_AXWINGSS_11",
+                                "name": "_axWingss_11",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_AXWINGSS_12",
+                                "name": "_axWingss_12",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_JETTOP_",
+                            "source_order": 1,
+                            "descriptors": [
+                              {
+                                "id": "_JETTOP_NULL",
+                                "name": "_JetTop_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_JETTOP_A",
+                                "name": "_JetTop_A",
+                                "chance": 0.0,
+                                "reference_paths": [
+                                  "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEVTOPANI.SCENE.MBIN"
+                                ],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_TYPE_",
+                            "source_order": 2,
+                            "descriptors": [
+                              {
+                                "id": "_TYPE_NON",
+                                "name": "_Type_Non",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_TYPE_BLACK1",
+                                "name": "_Type_Black1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_TYPE_WHITE1",
+                                "name": "_Type_White1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              },
+                              {
+                                "id": "_TYPE_SENTINEL1",
+                                "name": "_Type_Sentinel1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_EXWINGS_",
+                            "source_order": 3,
+                            "descriptors": [
+                              {
+                                "id": "_EXWINGS_NON",
+                                "name": "_exWings_non",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_EXWINGS_5S436",
+                                "name": "_exWings_5s436",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_TIPLIGHTS4_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_TIPLIGHTS4_A",
+                                          "name": "_tipLights4_a",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGSO_CTOP",
+                      "name": "_WingsO_cTop",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_TOPJETS_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_TOPJETS_NULL",
+                                "name": "_TopJets_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_TOPJETS_A",
+                                "name": "_TopJets_A",
+                                "chance": 0.0,
+                                "reference_paths": [
+                                  "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEVTOP.SCENE.MBIN"
+                                ],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_WINGSU_",
+                  "source_order": 1,
+                  "descriptors": [
+                    {
+                      "id": "_WINGSU_NULL",
+                      "name": "_WingsU_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_WINGSU_OBOT",
+                      "name": "_WingsU_oBot",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_JETBOTS_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_JETBOTS_NULL",
+                                "name": "_JetBots_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_JETBOTS_A",
+                                "name": "_JetBots_A",
+                                "chance": 0.0,
+                                "reference_paths": [
+                                  "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEVBOTA.SCENE.MBIN"
+                                ],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_TYPE_",
+                            "source_order": 1,
+                            "descriptors": [
+                              {
+                                "id": "_TYPE_NON1",
+                                "name": "_Type_non1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_TYPE_SENTINEL2",
+                                "name": "_Type_Sentinel2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_TYPE_WHITE2",
+                                "name": "_Type_White2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              },
+                              {
+                                "id": "_TYPE_BLACK2",
+                                "name": "_Type_Black2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGSU_CBOT",
+                      "name": "_WingsU_cBot",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_JETBOT_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_JETBOT_NULL",
+                                "name": "_JetBot_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_JETBOT_A",
+                                "name": "_JetBot_A",
+                                "chance": 0.0,
+                                "reference_paths": [
+                                  "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEVBOTB.SCENE.MBIN"
+                                ],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGSU_LEGS",
+                      "name": "_WingsU_Legs",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEL.SCENE.MBIN"
+                      ],
+                      "source_order": 3,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_H",
+            "name": "_Wings_H",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 1,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_WINGS1_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_WINGS1_NULL",
+                      "name": "_Wings1_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_WINGS1_O",
+                      "name": "_Wings1_O",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_SWINGS_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_SWINGS_NULL",
+                                "name": "_SWings_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_SWINGS_A2",
+                                "name": "_SWings_A2",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_TIPLIGHT_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_TIPLIGHT_NULL",
+                                          "name": "_TipLight_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_TIPLIGHT_A",
+                                          "name": "_TipLight_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_SWINGS_A3",
+                                "name": "_SWings_A3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_HORTOPW_",
+                            "source_order": 1,
+                            "descriptors": [
+                              {
+                                "id": "_HORTOPW_NULL",
+                                "name": "_HorTopW_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_HORTOPW_A",
+                                "name": "_HorTopW_A",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_ENGINES_",
+                            "source_order": 2,
+                            "descriptors": [
+                              {
+                                "id": "_ENGINES_NULL",
+                                "name": "_Engines_Null",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_ENGINES_A",
+                                "name": "_Engines_A",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_JETS_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_JETS_A",
+                                          "name": "_Jets_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEHBOTANI.SCENE.MBIN"
+                                          ],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_JETS_B",
+                                          "name": "_Jets_B",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEHTOPANI.SCENE.MBIN"
+                                          ],
+                                          "source_order": 1,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_JETS_C",
+                                          "name": "_Jets_C",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEHTOPANI.SCENE.MBIN",
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMEHBOTANI.SCENE.MBIN"
+                                          ],
+                                          "source_order": 2,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGS1_C",
+                      "name": "_Wings1_C",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_EXWINGSB_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_EXWINGSB_NULL4",
+                                "name": "_exWingsb_NULL4",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_EXWINGSB_5STS3",
+                                "name": "_exWingsb_5sts3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGS1_BF",
+                      "name": "_Wings1_BF",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_WINGS1_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_WINGS1_OBOT",
+                                "name": "_Wings1_oBot",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_SWINGS_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_SWINGS_A444",
+                                          "name": "_SWings_A444",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_SWINGS_A4",
+                                          "name": "_SWings_A4",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TIPLIGHT_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TIPLIGHT_LL",
+                                                    "name": "_TipLight_LL",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TIPLIGHT_A3",
+                                                    "name": "_TipLight_A3",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type_id": "_WINGS1B_",
+                                      "source_order": 1,
+                                      "descriptors": [
+                                        {
+                                          "id": "_WINGS1B_NULL",
+                                          "name": "_Wings1b_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_WINGS1B_CLOSEDTOP",
+                                          "name": "_Wings1b_closedTop",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_WINGS1_CBOT",
+                                "name": "_Wings1_cBot",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_WINGS1C_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_WINGS1C_NULL",
+                                          "name": "_Wings1c_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_WINGS1C_OPENTOP",
+                                          "name": "_Wings1c_openTop",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_HORTOPW_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_HORTOPW_NULL56",
+                                                    "name": "_HorTopW_NULL56",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_HORTOPW_A1",
+                                                    "name": "_HorTopW_A1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_EXWINGS_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_EXWINGS_443",
+                                                    "name": "_exWings_443",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_EXWINGS_5S1",
+                                                    "name": "_exWings_5s1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": {
+                                                      "lists": [
+                                                        {
+                                                          "type_id": "_TIPLIGHT_",
+                                                          "source_order": 0,
+                                                          "descriptors": [
+                                                            {
+                                                              "id": "_TIPLIGHT_U",
+                                                              "name": "_TipLight_U",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 0,
+                                                              "children": null
+                                                            },
+                                                            {
+                                                              "id": "_TIPLIGHT_A4",
+                                                              "name": "_TipLight_A4",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 1,
+                                                              "children": null
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  },
+                                                  {
+                                                    "id": "_EXWINGS_5S432",
+                                                    "name": "_exWings_5s432",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_WINGS1_TF",
+                      "name": "_Wings1_TF",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_WINGS1H_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_WINGS1H_OTOP",
+                                "name": "_Wings1H_oTop",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_WINGS1H_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_WINGS1H_NULL",
+                                          "name": "_Wings1H_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_WINGS1H_CLOSEDBOT",
+                                          "name": "_Wings1H_closedBot",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": null
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type_id": "_HORBOTW_",
+                                      "source_order": 1,
+                                      "descriptors": [
+                                        {
+                                          "id": "_HORBOTW_NULL33",
+                                          "name": "_HorBotW_NULL33",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_HORBOTW_A2",
+                                          "name": "_HorBotW_A2",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": null
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type_id": "_EXWINGS_",
+                                      "source_order": 2,
+                                      "descriptors": [
+                                        {
+                                          "id": "_EXWINGS_422",
+                                          "name": "_exWings_422",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_EXWINGS_422F",
+                                          "name": "_exWings_422f",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TIPLIGHT_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TIPLIGHT_N",
+                                                    "name": "_TipLight_N",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TIPLIGHT_A5",
+                                                    "name": "_TipLight_A5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "id": "_EXWINGS_444",
+                                          "name": "_exWings_444",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 2,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_WINGS1H_CTOP",
+                                "name": "_Wings1H_cTop",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_WINGS1H_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_WINGS1H_NULL1",
+                                          "name": "_Wings1H_NULL1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_WINGS1H_OPENBOT",
+                                          "name": "_Wings1H_openBot",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_SWINGS_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_SWINGS_NU3",
+                                                    "name": "_SWings_Nu3",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_SWINGS_A7",
+                                                    "name": "_SWings_A7",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": {
+                                                      "lists": [
+                                                        {
+                                                          "type_id": "_TIPLIGHT_",
+                                                          "source_order": 0,
+                                                          "descriptors": [
+                                                            {
+                                                              "id": "_TIPLIGHT_L",
+                                                              "name": "_TipLight_L",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 0,
+                                                              "children": null
+                                                            },
+                                                            {
+                                                              "id": "_TIPLIGHT_A2",
+                                                              "name": "_TipLight_A2",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 1,
+                                                              "children": null
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_WINGS_B",
+            "name": "_Wings_B",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/WINGSB.SCENE.MBIN"
+            ],
+            "source_order": 2,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_CARRIAGE_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_CARRIAGE_A",
+                      "name": "_Carriage_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMES.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_FRONTTIPS_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_FRONTTIPS_NULL",
+                                "name": "_FrontTips_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_TRUNKTOP_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_TRUNKTOP_NULL",
+                                          "name": "_TrunkTOP_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_TRUNKTOP_A",
+                                          "name": "_TrunkTOP_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPEA_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPEA_SENTINEL4X",
+                                                    "name": "_TypeA_Sentinel4x",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPEA_WHITE4X",
+                                                    "name": "_TypeA_White4x",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPEA_BLACK4X",
+                                                    "name": "_TypeA_Black4x",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_ANTSB_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_ANTSB_16",
+                                                    "name": "_antsb_16",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_ANTSB_15",
+                                                    "name": "_antsb_15",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "id": "_TRUNKTOP_B",
+                                          "name": "_TrunkTOP_B",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 2,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_SENTINEL4E",
+                                                    "name": "_Type_Sentinel4e",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE4E",
+                                                    "name": "_Type_White4e",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK4E",
+                                                    "name": "_Type_Black4e",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_ANTS_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_ANTS_15U",
+                                                    "name": "_ants_15u",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_ANTS_15",
+                                                    "name": "_ants_15",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type_id": "_TRUNKBOT_",
+                                      "source_order": 1,
+                                      "descriptors": [
+                                        {
+                                          "id": "_TRUNKBOT_NULL",
+                                          "name": "_TrunkBOT_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_TRUNKBOT_A",
+                                          "name": "_TrunkBOT_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_BLACK5",
+                                                    "name": "_Type_Black5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL5",
+                                                    "name": "_Type_Sentinel5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE5",
+                                                    "name": "_Type_White5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "id": "_TRUNKBOT_B",
+                                          "name": "_TrunkBOT_B",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 2,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_WHITE6",
+                                                    "name": "_Type_White6",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL6",
+                                                    "name": "_Type_Sentinel6",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK6",
+                                                    "name": "_Type_Black6",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "id": "_CARRIAGE_B",
+                      "name": "_Carriage_B",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMES.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_NWBOT_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_NWBOT_FULL",
+                                "name": "_NWBot_Full",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_EXTENSIONSBOT_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_EXTENSIONSBOT_NULL",
+                                          "name": "_ExtensionsBot_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_EXTENSIONSBOT_A",
+                                          "name": "_ExtensionsBot_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_WHITE6B",
+                                                    "name": "_Type_White6b",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL6B",
+                                                    "name": "_Type_Sentinel6b",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK6B",
+                                                    "name": "_Type_Black6b",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_NWBOT_HALF",
+                                "name": "_NWBot_Half",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_EXTENSIONSBOT_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_EXTENSIONSBOT_NULL1",
+                                          "name": "_ExtensionsBot_NULL1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_EXTENSIONSBOT_A1",
+                                          "name": "_ExtensionsBot_A1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_WHITE6B1",
+                                                    "name": "_Type_White6b1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL6B1",
+                                                    "name": "_Type_Sentinel6b1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK6B1",
+                                                    "name": "_Type_Black6b1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_NWBOT_CARRIAGE",
+                                "name": "_NWBot_Carriage",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_CARRIAGE_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_CARRIAGE_FULLBOT",
+                                          "name": "_Carriage_FullBot",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_WHITE6B5",
+                                                    "name": "_Type_White6b5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL6B5",
+                                                    "name": "_Type_Sentinel6b5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK6B5",
+                                                    "name": "_Type_Black6b5",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "id": "_CARRIAGE_HALFBOT",
+                                          "name": "_Carriage_HalfBot",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_WHITE6B15",
+                                                    "name": "_Type_White6b15",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_SENTINEL6B15",
+                                                    "name": "_Type_Sentinel6b15",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK6B15",
+                                                    "name": "_Type_Black6b15",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_NWTOP_",
+                            "source_order": 1,
+                            "descriptors": [
+                              {
+                                "id": "_NWTOP_FLIP",
+                                "name": "_NWTop_Flip",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_VAR_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_VAR_AA",
+                                          "name": "_Var_Aa",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_EXTRAWINGS_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_EXTRAWINGS_NULLZZ",
+                                                    "name": "_extrawings_NULLzz",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_EXTRAWINGS_TOPS4ZZ",
+                                                    "name": "_extrawings_tops4zz",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": {
+                                                      "lists": [
+                                                        {
+                                                          "type_id": "_TYPE_",
+                                                          "source_order": 0,
+                                                          "descriptors": [
+                                                            {
+                                                              "id": "_TYPE_BLACK1QZ",
+                                                              "name": "_Type_Black1qz",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 0,
+                                                              "children": null
+                                                            },
+                                                            {
+                                                              "id": "_TYPE_WHITE1QZ",
+                                                              "name": "_Type_White1qz",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 1,
+                                                              "children": null
+                                                            },
+                                                            {
+                                                              "id": "_TYPE_SENTINEL1QZ",
+                                                              "name": "_Type_Sentinel1qz",
+                                                              "chance": 0.0,
+                                                              "reference_paths": [],
+                                                              "source_order": 2,
+                                                              "children": null
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_NWTOP_FULL",
+                                "name": "_NWTop_Full",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_EXTENSIONSTOP_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_EXTENSIONSTOP_NULL",
+                                          "name": "_ExtensionsTop_NULL",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_EXTENSIONSTOP_A",
+                                          "name": "_ExtensionsTop_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_SENTINEL4EB",
+                                                    "name": "_Type_Sentinel4eb",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE4EB",
+                                                    "name": "_Type_White4eb",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK4EB",
+                                                    "name": "_Type_Black4eb",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_ANTS_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_ANTS_14B",
+                                                    "name": "_ants_14b",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_ANTS_15B",
+                                                    "name": "_ants_15b",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_NWTOP_HALF",
+                                "name": "_NWTop_Half",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_EXTENSIONSTOP_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_EXTENSIONSTOP_NULL1",
+                                          "name": "_ExtensionsTop_NULL1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_EXTENSIONSTOP_A1",
+                                          "name": "_ExtensionsTop_A1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_SENTINEL4EB1",
+                                                    "name": "_Type_Sentinel4eb1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE4EB1",
+                                                    "name": "_Type_White4eb1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK4EB1",
+                                                    "name": "_Type_Black4eb1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_ANTS_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_ANTS_14B1",
+                                                    "name": "_ants_14b1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_ANTS_15B1",
+                                                    "name": "_ants_15b1",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "id": "_NWTOP_CARRIAGE",
+                                "name": "_NWTop_Carriage",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_CARRIAGE_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_CARRIAGE_FULL",
+                                          "name": "_Carriage_Full",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_SENTINEL4EB2",
+                                                    "name": "_Type_Sentinel4eb2",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE4EB2",
+                                                    "name": "_Type_White4eb2",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK4EB2",
+                                                    "name": "_Type_Black4eb2",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_ANTS_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_ANTS_14B2",
+                                                    "name": "_ants_14b2",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_ANTS_15B2",
+                                                    "name": "_ants_15b2",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "id": "_CARRIAGE_HALF",
+                                          "name": "_Carriage_Half",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": {
+                                            "lists": [
+                                              {
+                                                "type_id": "_TYPE_",
+                                                "source_order": 0,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_TYPE_SENTINEL4EB11",
+                                                    "name": "_Type_Sentinel4eb11",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_WHITE4EB11",
+                                                    "name": "_Type_White4eb11",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_TYPE_BLACK4EB11",
+                                                    "name": "_Type_Black4eb11",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 2,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type_id": "_ANTS_",
+                                                "source_order": 1,
+                                                "descriptors": [
+                                                  {
+                                                    "id": "_ANTS_14B11",
+                                                    "name": "_ants_14b11",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 0,
+                                                    "children": null
+                                                  },
+                                                  {
+                                                    "id": "_ANTS_15B11",
+                                                    "name": "_ants_15b11",
+                                                    "chance": 0.0,
+                                                    "reference_paths": [],
+                                                    "source_order": 1,
+                                                    "children": null
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "type_id": "_SKIRT_",
+        "source_order": 3,
+        "descriptors": [
+          {
+            "id": "_SKIRT_A",
+            "name": "_Skirt_A",
+            "chance": 0.0,
+            "reference_paths": [
+              "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMES.SCENE.MBIN"
+            ],
+            "source_order": 0,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_SIDEENGINES_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_SIDEENGINES_NULL",
+                      "name": "_sideEngines_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_SIDEENGINES_A2",
+                      "name": "_sideEngines_A2",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMESIDESANI.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_UNDERWING_",
+                  "source_order": 1,
+                  "descriptors": [
+                    {
+                      "id": "_UNDERWING_NULL",
+                      "name": "_Underwing_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_UNDERWING_A",
+                      "name": "_Underwing_A",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_ASIDES_",
+                  "source_order": 2,
+                  "descriptors": [
+                    {
+                      "id": "_ASIDES_A2",
+                      "name": "_asides_A2",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASIDES_A4",
+                      "name": "_asides_A4",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASIDES_AE",
+                      "name": "_asides_Ae",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_AFRONT_",
+                  "source_order": 3,
+                  "descriptors": [
+                    {
+                      "id": "_AFRONT_SNOUT1",
+                      "name": "_aFront_snout1",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_AFRONT_SNOUT2",
+                      "name": "_aFront_snout2",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_GRILL_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_GRILL_NULL1",
+                                "name": "_grill_NULL1",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_GRILL_SNOUT10S3",
+                                "name": "_grill_snout10s3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_GRILL_SNOUT3",
+                                "name": "_grill_snout3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              },
+                              {
+                                "id": "_GRILL_SNOUT11",
+                                "name": "_grill_snout11",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": null
+                              },
+                              {
+                                "id": "_GRILL_SNOUT10S6",
+                                "name": "_grill_snout10s6",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 4,
+                                "children": null
+                              },
+                              {
+                                "id": "_GRILL_SNOUT22",
+                                "name": "_grill_snout22",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 5,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_TEETH_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_TEETH_A",
+                                          "name": "_Teeth_A",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_TEETH_B",
+                                          "name": "_Teeth_B",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_TEETH_C",
+                                          "name": "_Teeth_C",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 2,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_TEETH_D",
+                                          "name": "_Teeth_D",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 3,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_AALTSKIRT_",
+                  "source_order": 4,
+                  "descriptors": [
+                    {
+                      "id": "_AALTSKIRT_NULL",
+                      "name": "_aAltSkirt_Null",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_AALTSKIRT_A",
+                      "name": "_aAltSkirt_A",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_VAR_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_VAR_A7",
+                                "name": "_Var_A7",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_VAR_A8",
+                                "name": "_Var_A8",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_AENDWINGS_",
+                  "source_order": 5,
+                  "descriptors": [
+                    {
+                      "id": "_AENDWINGS_NULL",
+                      "name": "_aEndWings_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_AENDWINGS_ANT",
+                      "name": "_aEndWings_Ant",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_ENGINEFLAME_",
+                  "source_order": 6,
+                  "descriptors": [
+                    {
+                      "id": "_ENGINEFLAME_1",
+                      "name": "_EngineFlame_1",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY1.SCENE.MBIN"
+                      ],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINEFLAME_2",
+                      "name": "_EngineFlame_2",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY2.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINEFLAME_3",
+                      "name": "_EngineFlame_3",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY3.SCENE.MBIN"
+                      ],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINEFLAME_4",
+                      "name": "_EngineFlame_4",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY4.SCENE.MBIN"
+                      ],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINEFLAME_5",
+                      "name": "_EngineFlame_5",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY5.SCENE.MBIN"
+                      ],
+                      "source_order": 4,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINEFLAME_6",
+                      "name": "_EngineFlame_6",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY6.SCENE.MBIN"
+                      ],
+                      "source_order": 5,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINEFLAME_7",
+                      "name": "_EngineFlame_7",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY7.SCENE.MBIN"
+                      ],
+                      "source_order": 6,
+                      "children": null
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_ASKIRTING_",
+                  "source_order": 7,
+                  "descriptors": [
+                    {
+                      "id": "_ASKIRTING_A6",
+                      "name": "_askirting_A6",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A1S6",
+                      "name": "_askirting_A1s6",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A1S3",
+                      "name": "_askirting_A1s3",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 2,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A1S",
+                      "name": "_askirting_A1s",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 3,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A8",
+                      "name": "_askirting_A8",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 4,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A1S10",
+                      "name": "_askirting_A1s10",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 5,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A1S11",
+                      "name": "_askirting_A1s11",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 6,
+                      "children": null
+                    },
+                    {
+                      "id": "_ASKIRTING_A1S12",
+                      "name": "_askirting_A1s12",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 7,
+                      "children": null
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": "_SKIRT_B",
+            "name": "_Skirt_B",
+            "chance": 0.0,
+            "reference_paths": [],
+            "source_order": 1,
+            "children": {
+              "lists": [
+                {
+                  "type_id": "_SKIRTWINGS_",
+                  "source_order": 0,
+                  "descriptors": [
+                    {
+                      "id": "_SKIRTWINGS_NULL",
+                      "name": "_SkirtWings_NULL",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_SKIRTWINGS_A",
+                      "name": "_SkirtWings_A",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_ALTSKIRTING_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_ALTSKIRTING_NULL",
+                                "name": "_AltSkirting_NULL",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_ALTSKIRTING_A",
+                                "name": "_AltSkirting_A",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              }
+                            ]
+                          },
+                          {
+                            "type_id": "_ASKIRTING_",
+                            "source_order": 1,
+                            "descriptors": [
+                              {
+                                "id": "_ASKIRTING_NULL3",
+                                "name": "_askirting_NULL3",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A7",
+                                "name": "_askirting_A7",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A1S7",
+                                "name": "_askirting_A1s7",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 2,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A1S8",
+                                "name": "_askirting_A1s8",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 3,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A1S9",
+                                "name": "_askirting_A1s9",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 4,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A9",
+                                "name": "_askirting_A9",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 5,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A1S13",
+                                "name": "_askirting_A1s13",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 6,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A1S14",
+                                "name": "_askirting_A1s14",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 7,
+                                "children": null
+                              },
+                              {
+                                "id": "_ASKIRTING_A1S15",
+                                "name": "_askirting_A1s15",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 8,
+                                "children": null
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type_id": "_ENGINE_",
+                  "source_order": 1,
+                  "descriptors": [
+                    {
+                      "id": "_ENGINE_NULL2",
+                      "name": "_Engine_NULL2",
+                      "chance": 0.0,
+                      "reference_paths": [],
+                      "source_order": 0,
+                      "children": null
+                    },
+                    {
+                      "id": "_ENGINE_A",
+                      "name": "_Engine_A",
+                      "chance": 0.0,
+                      "reference_paths": [
+                        "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMES.SCENE.MBIN"
+                      ],
+                      "source_order": 1,
+                      "children": {
+                        "lists": [
+                          {
+                            "type_id": "_BODYA_",
+                            "source_order": 0,
+                            "descriptors": [
+                              {
+                                "id": "_BODYA_NULL",
+                                "name": "_BodyA_Null",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 0,
+                                "children": null
+                              },
+                              {
+                                "id": "_BODYA_1N",
+                                "name": "_BodyA_1n",
+                                "chance": 0.0,
+                                "reference_paths": [],
+                                "source_order": 1,
+                                "children": {
+                                  "lists": [
+                                    {
+                                      "type_id": "_ASIDES_",
+                                      "source_order": 0,
+                                      "descriptors": [
+                                        {
+                                          "id": "_ASIDES_A5",
+                                          "name": "_asides_A5",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ASIDES_A6",
+                                          "name": "_asides_A6",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 1,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ASIDES_AE1",
+                                          "name": "_asides_Ae1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 2,
+                                          "children": null
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type_id": "_ENGINEFLAME_",
+                                      "source_order": 1,
+                                      "descriptors": [
+                                        {
+                                          "id": "_ENGINEFLAME_1B",
+                                          "name": "_EngineFlame_1b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY1.SCENE.MBIN"
+                                          ],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ENGINEFLAME_2B",
+                                          "name": "_EngineFlame_2b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY2.SCENE.MBIN"
+                                          ],
+                                          "source_order": 1,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ENGINEFLAME_3B",
+                                          "name": "_EngineFlame_3b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY3.SCENE.MBIN"
+                                          ],
+                                          "source_order": 2,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ENGINEFLAME_4B",
+                                          "name": "_EngineFlame_4b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY4.SCENE.MBIN"
+                                          ],
+                                          "source_order": 3,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ENGINEFLAME_5B",
+                                          "name": "_EngineFlame_5b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY5.SCENE.MBIN"
+                                          ],
+                                          "source_order": 4,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ENGINEFLAME_6B",
+                                          "name": "_EngineFlame_6b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY6.SCENE.MBIN"
+                                          ],
+                                          "source_order": 5,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_ENGINEFLAME_7B",
+                                          "name": "_EngineFlame_7b",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENGINEFLAMEBODY7.SCENE.MBIN"
+                                          ],
+                                          "source_order": 6,
+                                          "children": null
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type_id": "_SIDEENGINES_",
+                                      "source_order": 2,
+                                      "descriptors": [
+                                        {
+                                          "id": "_SIDEENGINES_NULL1",
+                                          "name": "_sideEngines_NULL1",
+                                          "chance": 0.0,
+                                          "reference_paths": [],
+                                          "source_order": 0,
+                                          "children": null
+                                        },
+                                        {
+                                          "id": "_SIDEENGINES_A3",
+                                          "name": "_sideEngines_A3",
+                                          "chance": 0.0,
+                                          "reference_paths": [
+                                            "MODELS/COMMON/SPACECRAFT/SENTINELSHIP/PARTS/ENFLAMESIDESANI.SCENE.MBIN"
+                                          ],
+                                          "source_order": 1,
+                                          "children": null
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
